@@ -12,7 +12,7 @@ This pattern is useful for existing applications that expect files, bootstrappin
 
 ## Run it locally
 
-You need Node.js 22 or later and a running Docker-compatible engine. Go 1.26 or later is also required to run the Go tests outside the image build.
+You need Node.js 22.19.0 or later and a running Docker-compatible engine. Go 1.26 or later is also required to run the Go tests outside the image build.
 
 Install the dependencies:
 
